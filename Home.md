@@ -20,12 +20,13 @@ Created a repository cs5551_6-2_lab-assignments in GitHub Account
 
 ![Repository](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/respository%20creation.png)
 
-Creted source and doccumentation folders 
+Create source and doccumentation folders 
 
 ![Directories](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/source%20and%20doccumentation.png)
 
-Push the folders to Remote Github using GitHub Desktop
+Click on clone or Download and open in GitHub Desktop.Click on Commit to master and Push origin. The folders will present in our repository in GitHub Account
 
 ![RemoteGithub](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/remote.png)
+
 This is UML Class Diagram for ATM Machine
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
