@@ -15,6 +15,8 @@ Open Android Virtual Device (AVD) screen and see Hello World App displayed on th
 Reference: https://developer.android.com/training/basics/firstapp/creating-project.html
 
 
+![Repository](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/respository%20creation.png)
+
 
 This is UML Class Diagram for ATM Machine
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
