@@ -45,5 +45,7 @@ We divided Lab Assignment-1 in to two parts. Hello World App in Android Studio a
 
 ![Contributors](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/contributors%20chart.png)
 
+**UML Class Diagram for ATM Machine**
+
 This is UML Class Diagram for ATM Machine.There are 6 Classes and each class has its Attributes and Operations. There are relationships like Aggregation, Association, Generalization, Composition between the classes. Aggregation is between Bank and ATM, Bank and Account. Association is between ATM and customer. As Account is the Parent Class, Current and Savings Accounts are the Child Class, they have Generalization relationship in between them.
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
