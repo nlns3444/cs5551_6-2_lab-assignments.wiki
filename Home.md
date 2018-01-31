@@ -41,6 +41,7 @@ create three Milestones and add issues to every Milestone. Drag them to closed s
 
 ![Milestone3](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%203.png)
 
+**Contribution Chart**
 We divided Lab Assignment-1 in to two parts. Hello World App in Android Studio and creating repositories and folders in GitHub Account is done by Sandeep. Milestones and UML Class Diagram for ATM Machine is done by Sireesha.  
 
 ![Contributors](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/contributors%20chart.png)
