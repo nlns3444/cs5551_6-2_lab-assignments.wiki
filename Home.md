@@ -4,7 +4,7 @@
 
 **Member 2**:Pandala Sireesha, Class id-24
 
-**ICP Team ID:**6-2
+**ICP Team ID**:6-2
 
 
 **Creating Hello World App in Android**
