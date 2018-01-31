@@ -1,3 +1,8 @@
+# Lab Assignment 1
+
+
+
+
 **Creating Hello World App in Android**
 
 Open Android Studio and click on Start a new Android Studio project. In the Create New Project, enter Application Name and Company Domain and click on Next. Keep the default values in Target Android Devices and click Next. In the Add an Activity to Mobile screen, select Empty Activity and click Next. Keep the default values in Configure Activity screen and click Finish. Android Studio opens the IDE and select Android view in the Project window.We can see files like MainActivity, activity_main.xml, AndroidManifest.xml
