@@ -1,7 +1,9 @@
 # Lab Assignment 1
 
 **Member 1:**Nukala lakshmi Naga Sai Sandeep, Class id-23
-**Member 2:**P,andala Sireesha, Class id-24
+
+**Member 2:**Pandala Sireesha, Class id-24
+
 **ICP Team ID:**6-2
 
 
