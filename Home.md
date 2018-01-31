@@ -12,7 +12,7 @@ Open Android Virtual Device (AVD) screen and see Hello World App displayed on th
 
 ![HelloWorld](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/helloworld%20output.png)
 
-
+Reference: https://developer.android.com/training/basics/firstapp/creating-project.html
 
 
 
