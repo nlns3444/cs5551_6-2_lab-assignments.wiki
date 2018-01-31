@@ -26,7 +26,7 @@ Create source and doccumentation folders
 
 Click on clone or Download and open in GitHub Desktop.Click on Commit to master and Push origin. The folders will present in our repository in GitHub Account
 
-![RemoteGithub](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/remote.png)
+![RemoteGithub](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/Remote.PNG)
 
 **ZenHub Tool Account**
 
@@ -41,8 +41,9 @@ create three Milestones and add issues to every Milestone. Drag them to closed s
 
 ![Milestone3](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%203.png)
 
+We divided Lab Assignment-1 in to two parts. Hello World App in Android Studio and creating repositories and folders in GitHub Account is done by Sandeep. Milestones and UML Class Diagram for ATM Machine is done by Sireesha.  
 
 ![Contributors](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/contributors%20chart.png)
 
-This is UML Class Diagram for ATM Machine
+This is UML Class Diagram for ATM Machine.There are 6 Classes and each class has its Attributes and Operations. There are relationships like Aggregation, Association, Generalization, Composition between the classes. Aggregation is between Bank and ATM, Bank and Account. Association is between ATM and customer. As Account is the Parent Class, Current and Savings Accounts are the Child Class, they have Generalization relationship in between them.
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
