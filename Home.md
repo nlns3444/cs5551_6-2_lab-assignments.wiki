@@ -1,2 +1,12 @@
+**Creating Hello World App in Android**
+
+Open Android Studio and click on Start a new Android Studio project. In the Create New Project, enter Application Name and Company Domain and click on Next. Keep the default values in Target Android Devices and click Next. In the Add an Activity to Mobile screen, select Empty Activity and click Next. Keep the default values in Configure Activity screen and click Finish. Android Studio opens the IDE and select Android view in the Project window.We can see files like MainActivity, activity_main.xml, AndroidManifest.xml
+
+![MainActivity.java](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/java%20part%20%40hellow.png)
+To run the app on emulator,click the app module in Project window and select Run. click Create New Virtual Device in the Select Deployment Target window.In the Select Hardware system , click on Pixel and click Next.
+
+
+
+
 This is UML Class Diagram for ATM Machine
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
