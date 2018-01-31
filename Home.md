@@ -29,12 +29,14 @@ Click on clone or Download and open in GitHub Desktop.Click on Commit to master 
 ![RemoteGithub](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/remote.png)
 
 **ZenHub Tool Account**
-create three Milestones
+create three Milestones and add issues to every Milestone. Drag them to closed status and see the analytics graph.
 ![Milestone1](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%201.png)
 
 ![Milestone2](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone2.png)
 
 ![Milestone3](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%203.png)
+
+![Tasks](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/tasks.png)
 
 ![Contributors](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/contributors%20chart.png)
 
