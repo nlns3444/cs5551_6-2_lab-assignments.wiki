@@ -14,11 +14,18 @@ Open Android Virtual Device (AVD) screen and see Hello World App displayed on th
 
 Reference: https://developer.android.com/training/basics/firstapp/creating-project.html
 
+**GitHub Account**
+
+Created a repository cs5551_6-2_lab-assignments in GitHub Account
 
 ![Repository](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/respository%20creation.png)
 
+Creted source and doccumentation folders 
+
 ![Directories](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/source%20and%20doccumentation.png)
 
+Push the folders to Remote Github using GitHub Desktop
 
+![RemoteGithub](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/remote.png)
 This is UML Class Diagram for ATM Machine
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
