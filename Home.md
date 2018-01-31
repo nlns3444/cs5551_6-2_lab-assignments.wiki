@@ -10,6 +10,7 @@ To run the app on emulator,click the app module in Project window and select Run
 
 Open Android Virtual Device (AVD) screen and see Hello World App displayed on the screen.
 
+![HelloWorld](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/helloworld%20output.png)
 
 
 
