@@ -32,5 +32,7 @@ Click on clone or Download and open in GitHub Desktop.Click on Commit to master 
 
 ![Milestone2](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone2.png)
 
+![Milestone3](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%203.png)
+
 This is UML Class Diagram for ATM Machine
 ![ATM](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/ATM.PNG)
