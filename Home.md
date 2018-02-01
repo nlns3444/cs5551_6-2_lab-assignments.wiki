@@ -46,10 +46,13 @@ create three Milestones and add issues to every Milestone. Drag them to closed s
 the above picture shows that the issues that were created in all the three milestones have been moved to the closed column in the boards
 
 ![Milestone1](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%201.png)
+analytics graph of milestone1
 
 ![Milestone2](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone2.png)
+analytics graph of milestone2
 
 ![Milestone3](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%203.png)
+analytics graph of milestone3
 
 **Contribution Chart**
 We divided Lab Assignment-1 in to two parts. Hello World App in Android Studio and creating repositories and folders in GitHub Account is done by Sandeep. Milestones and UML Class Diagram for ATM Machine is done by Sireesha.  
