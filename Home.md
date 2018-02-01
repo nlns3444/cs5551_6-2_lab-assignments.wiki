@@ -6,9 +6,9 @@
 
 **ICP Team ID**:6-2
 
-**contributions:
-1.Nukala lakshmi naga sai sandeep(github creation, zenhub iterations, wiki)
-2.:Pandala Sireesha(hello world by Andriod studio, uml, wiki)
+**contributions**:
+1.Nukala Lakshmi Naga Sai Sandeep(GitHub Creation, ZenHub iterations, wiki)
+2.Pandala Sireesha(Hello World App in Android Studio, UML Class Diagram, wiki)
 
 
 **Creating Hello World App in Android**
@@ -32,7 +32,7 @@ Reference: https://developer.android.com/training/basics/firstapp/creating-proje
 
 **GitHub Account**
 
-Created a repository cs5551_6-2_lab-assignments in GitHub Account
+Create a repository cs5551_6-2_lab-assignments in GitHub Account
 
 ![Repository](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/respository%20creation.png)
 
