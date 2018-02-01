@@ -18,7 +18,7 @@ Open Android Studio and click on Start a new Android Studio project. In the Crea
 ![MainActivity.java](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/java%20part%20%40hellow.png)
 
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/gradle%20sripts.png)
-the above pictures gives idea over of the gradle scripts that we have used in the studio to develop the application
+The above picture gives an idea about the gradle scripts that we  used in the studio to develop the application.
 
 To run the app on emulator,click the app module in Project window and select Run. click Create New Virtual Device in the Select Deployment Target window.In the Select Hardware system , click on Pixel and click Next. In the System Image screen, select the version of API level. In the Select Deployment Target, select the device and click OK.
 
@@ -73,7 +73,8 @@ This is UML Class Diagram for ATM Machine.There are 6 Classes and each class has
 
 
 
-# reference:[1]. https://google-developer-training.gitbooks.io/android-developer-fundamentals-course-practicals/content/en/Unit%201/11_p_hello_world.html
+# Reference:
+[1]. https://google-developer-training.gitbooks.io/android-developer-fundamentals-course-practicals/content/en/Unit%201/11_p_hello_world.html
 
 [2]. https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/class-diagram-for-ATM-system-UML/Class-Diagram-ATM-system-750x660.png
 
