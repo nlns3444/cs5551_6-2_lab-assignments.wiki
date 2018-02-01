@@ -43,6 +43,7 @@ create three Milestones and add issues to every Milestone. Drag them to closed s
 
 ![Tasks](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/tasks.png)
 
+the above picture shows that the issues that were created in all the three milestones have been moved to the closed column in the boards
 
 ![Milestone1](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/milestone%201.png)
 
