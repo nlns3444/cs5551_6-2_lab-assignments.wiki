@@ -7,7 +7,9 @@
 **ICP Team ID**:6-2
 
 **contributions**:
+
 1.Nukala Lakshmi Naga Sai Sandeep(GitHub Creation, ZenHub iterations, wiki)
+
 2.Pandala Sireesha(Hello World App in Android Studio, UML Class Diagram, wiki)
 
 
