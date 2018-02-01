@@ -17,6 +17,9 @@ Open Android Studio and click on Start a new Android Studio project. In the Crea
 
 ![MainActivity.java](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/java%20part%20%40hellow.png)
 
+![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/gradle%20sripts.png)
+the above pictures gives idea over of the gradle scripts that we have used in the studio to develop the application
+
 To run the app on emulator,click the app module in Project window and select Run. click Create New Virtual Device in the Select Deployment Target window.In the Select Hardware system , click on Pixel and click Next. In the System Image screen, select the version of API level. In the Select Deployment Target, select the device and click OK.
 
 ![Select Deployment Window](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/virtual%20emulator.png)
