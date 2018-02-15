@@ -99,10 +99,8 @@ is in the image shown below
 
 
 ## register page:
-
-
-          this page shows up when the user hits up the sign up button so the user can create an account 
-
+  
+          when the user wants sign up without using facebook or google, they can sign up manually in the register page
 
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab2/Documentation/registe%20page.png)
 
