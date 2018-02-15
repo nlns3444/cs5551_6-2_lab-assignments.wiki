@@ -193,4 +193,10 @@ js lint can be used to check the quality of the code, and I had placed my code a
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab2/Documentation/Screen%20Shot%202018-02-14%20at%201.16.57%20PM.png)
 
 
+## reference:
+
+1.	https://developers.facebook.com/docs/facebook-login/manually-build-a-login-flow
+2.	https://docs.google.com/spreadsheets/d/1b6CCWjxU33VfiaySHD4961BqmsmeVusr4pV2D6auv4/edit#gid=1973386343
+
+
              
