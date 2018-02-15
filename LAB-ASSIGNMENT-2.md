@@ -146,7 +146,7 @@ is in the image shown below
      when the user wishes to sign up using the google, the page will be redirected to the google account login
      where the google asks the permission of the user
 
-![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab2/Documentation/google%20login.png)
+![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab2/Documentation/google%20login.jpg)
 
 
 ## after logging in:
