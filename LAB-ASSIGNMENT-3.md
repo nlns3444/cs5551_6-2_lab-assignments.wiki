@@ -44,7 +44,7 @@ Register App in Firebase Console
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab3/doccumentation/register%20app%20in%20firebase.png)
 
 
-##twitter signup/signin
+## twitter signup/signin
 Login Activity with twitter
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab3/doccumentation/login%20activity.png)
 
