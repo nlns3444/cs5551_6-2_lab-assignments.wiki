@@ -63,6 +63,7 @@ when the app opens, it shows the different ways that we can sign up for the app
 ## twitter authorization
 twitter authorization, requested when we sign into the app using twitter 
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab3/doccumentation/twitter%20auth.png)
+![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab3/doccumentation/twitter%20login.png)
 ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/lab3/doccumentation/page%20says%20go%20back%20to%20app.png)
 
 
